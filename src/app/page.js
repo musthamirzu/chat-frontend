@@ -1,10 +1,10 @@
-import UserList from "./components/UserList";
+import Register from "./components/Register";
 
 export default function HomePage() {
   return (
     <>
-      <h1 className="text-2xl font-bold mb-6">All Users</h1>
-      <UserList />
+      
+      <Register/>
     </>
   );
 }
